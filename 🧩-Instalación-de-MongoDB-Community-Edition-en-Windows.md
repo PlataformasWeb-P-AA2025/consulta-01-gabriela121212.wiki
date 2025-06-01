@@ -1,4 +1,4 @@
-# 🧩 Instalación de MongoDB Community Edition en Windows
+# Instalación de MongoDB Community Edition en Windows
 
 ## Paso 1:
 
