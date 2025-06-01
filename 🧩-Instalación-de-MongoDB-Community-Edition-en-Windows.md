@@ -68,4 +68,4 @@ Abre el Símbolo del sistema (CMD) y ejecuta:
 
 Abre una nueva terminal y ejecuta:
 
-mongo
+![image](https://github.com/user-attachments/assets/80534281-4278-4517-98cb-5b1559ac4ad0)
